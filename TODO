@@ -1,0 +1,18 @@
+1 VARIANT
+1. N+1 Optimization:
+ProductListModelSerializerda har bir mahsulot uchun umumiy sevimlilar sonini (favorites_count) chiqaruvchi field qo‘shing.
+Database so‘rovlari soni mahsulotlar soniga bog‘liq bo‘lmasligi (N+1 muammosi bo‘lmasligi) kerak.
+
+2. Validation Logic:
+UserRegisterModelSerializerda foydalanuvchi yoshi 18 dan kichik bo‘lsa,
+ValidationError qaytaruvchi validate_birth_date metodini yozing.
+
+3. Cart Security:
+CartItemListAPIViewda foydalanuvchi faqat o‘ziga tegishli savatchadagi mahsulotlarni ko‘rishi uchun get_querysetni to‘g‘ri filtrlang.
+
+4. Custom Field:
+CartItemModelSerializerda har bir element uchun umumiy narxni (total_price = quantity * product.price) hisoblab beruvchi SerializerMethodField yarating.
+
+5. Filtering:
+Product API uchun mahsulot nomi (name) bo‘yicha qidiruv (SearchFilter) va narx bo‘yicha saralash (OrderingFilter) imkoniyatini qo‘shing.
+
